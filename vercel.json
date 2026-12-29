@@ -1,0 +1,5 @@
+{
+  "cleanUrls": true,
+  "rewrites": [{ "source": "/:ind(hvac|facility|service|interiors)", "destination": "/index.html" }],
+  "headers": [{ "source": "/clips/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }]
+}

@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MindboxOS for HVAC & MEP contractors</title>
+<meta name="claude:search" content="A sales page for MindboxOS that explains the everyday problems of HVAC and MEP contractors, facility management companies, service and AMC contractors, and interior and civil contractors. Visitors switch industry with pills at the top, read the problems, and watch looping product clips step by step. Dark green hero with a WhatsApp-style evening summary, light sections below.">
+<meta name="description" content="See every site on one page, and get it on WhatsApp each evening. MindboxOS by Mindbox Tech LLP, Surat.">
+<meta property="og:title" content="MindboxOS: one page for every site">
+<meta property="og:description" content="The problems project and service businesses live with, and how MindboxOS handles them. HVAC & MEP, facility management, service & AMC, interiors & civil.">
+<meta property="og:image" content="/clips/hv-sites.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23005A46%27/%3E%3Cpath d=%27M10 7h12v18H10zM13 11h2M17 11h2M13 15h2M17 15h2M14 25v-4h4v4%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pri:#005A46;--dark:#00382B;--mint:#CFEADF;--soft:#5B5854;--line:#E4E1DB;--bg:#FAF8F7;--ink:#0E0C09;--ondark:#C6DDD5;--red:#B42318;--amber:#B54708}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Geist,Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--pri)}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{text-wrap:pretty;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+button{font:inherit;cursor:pointer}
+
+/* header */
+header{border-bottom:1px solid var(--line);background:var(--bg)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo i{width:32px;height:32px;border-radius:8px;background:var(--pri);display:flex;align-items:center;justify-content:center}
+.logo b{font-size:19px;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:12px 18px;border-radius:8px;border:0}
+.btn.pri{background:var(--pri);color:#fff}
+.btn.pri:hover{background:var(--dark);color:#fff}
+.btn.light{background:#fff;color:var(--dark)}
+.btn.ghost{color:#fff;border:1px solid #4F7D70}
+
+/* hero */
+.hero{background:var(--dark);color:#fff;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:22px 22px}
+.hero .wrap{padding-top:40px;padding-bottom:56px}
+.for{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ondark);margin-bottom:12px}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{border:1px solid #2F6355;background:transparent;color:#E6F2ED;border-radius:999px;padding:10px 16px;font-size:15px;font-weight:500;transition:background .15s,color .15s}
+.pill:hover{background:rgba(255,255,255,.08)}
+.pill[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:var(--dark);font-weight:600}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;margin-top:36px}
+.hero h1{font-size:clamp(34px,4.8vw,56px);line-height:1.04;letter-spacing:-.035em;font-weight:700}
+.hero .sub{font-size:19px;line-height:1.55;color:var(--ondark);margin-top:18px;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.who{margin-top:18px;font-size:14px;color:var(--ondark)}
+
+/* whatsapp mock */
+.wa{background:#EFEAE2;border-radius:16px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.35);max-width:470px;justify-self:end;width:100%;color:var(--ink)}
+.wa-top{display:flex;align-items:center;gap:10px;padding:4px 4px 12px;border-bottom:1px solid rgba(0,0,0,.06);margin-bottom:12px}
+.wa-av{width:34px;height:34px;border-radius:50%;background:var(--pri);display:flex;align-items:center;justify-content:center}
+.wa-top b{font-size:14px;display:block}
+.wa-top span{font-size:12px;color:var(--soft)}
+.bubble{background:#fff;border-radius:0 10px 10px 10px;padding:11px 13px 8px;font-size:14px;line-height:1.45;min-height:120px}
+.bubble .t{font-weight:600;margin-bottom:6px}
+.bubble .ln{opacity:0;transform:translateY(4px);transition:opacity .35s,transform .35s;margin-top:5px}
+.bubble .ln.on{opacity:1;transform:none}
+.bubble .blk{color:var(--red)}
+.bubble .time{font-size:11px;color:#8a8580;text-align:right;margin-top:6px}
+.typing{display:inline-flex;gap:4px;padding:10px 12px;background:#fff;border-radius:10px}
+.typing i{width:6px;height:6px;border-radius:50%;background:#aaa;animation:dot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.wa-note{font-size:12px;color:var(--soft);margin:10px 4px 0}
+
+/* sections */
+section.s{padding:72px 0}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--pri)}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;letter-spacing:-.03em;margin-top:10px}
+.lede{font-size:18px;line-height:1.55;color:var(--soft);margin-top:12px;max-width:720px}
+.pains{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.pain{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.pain .n{width:30px;height:30px;border-radius:8px;background:#FDECEA;color:var(--red);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.pain h3{font-size:18px;letter-spacing:-.01em;line-height:1.25}
+.pain p{font-size:15px;line-height:1.5;color:var(--soft)}
+
+/* how it works */
+.how{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.how-grid{display:grid;grid-template-columns:380px 1fr;gap:36px;margin-top:32px;align-items:start}
+.steps{display:flex;flex-direction:column;gap:8px}
+.step{text-align:left;background:transparent;border:1px solid transparent;border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:30px 1fr;gap:4px 12px;color:var(--ink);position:relative;overflow:hidden}
+.step:hover{background:var(--bg)}
+.step[aria-selected=true]{background:var(--bg);border-color:var(--line)}
+.step .k{grid-row:span 2;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--soft);background:#fff}
+.step[aria-selected=true] .k{background:var(--pri);border-color:var(--pri);color:#fff}
+.step b{font-size:16px;line-height:1.3;font-weight:600}
+.step span.d,.step .mod{grid-column:2}
+.step span.d{font-size:14px;line-height:1.45;color:var(--soft);display:none}
+.step[aria-selected=true] span.d{display:block}
+.step .mod{font-size:12px;color:var(--pri);font-weight:600;margin-top:4px;display:none}
+.step[aria-selected=true] .mod{display:block}
+.step .bar{position:absolute;left:0;bottom:0;height:3px;background:var(--pri);width:0}
+.stage{position:sticky;top:20px;min-width:0}
+.how-grid>*{min-width:0}
+.frame{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;box-shadow:0 12px 40px rgba(14,12,9,.08)}
+.chrome{display:flex;align-items:center;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);background:#F4F1EE}
+.chrome i{width:10px;height:10px;border-radius:50%;background:#DCD7D0}
+.chrome .url{margin-left:10px;font-size:12px;color:var(--soft);background:#fff;border:1px solid var(--line);border-radius:6px;padding:3px 10px;flex:1;max-width:340px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.screen{position:relative;aspect-ratio:16/10;background:#F4F1EE;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.screen video{display:block;width:100%;height:100%;object-fit:contain}
+.screen.phone{background:linear-gradient(160deg,#E9F3EF,#F4F1EE)}
+.screen.phone video{width:auto;height:94%;border-radius:22px;border:6px solid #1c1b1a;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.tag{position:absolute;left:12px;bottom:12px;font-size:12px;background:rgba(14,12,9,.72);color:#fff;border-radius:6px;padding:4px 8px}
+.ctl{position:absolute;right:12px;bottom:12px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(14,12,9,.72);color:#fff;display:flex;align-items:center;justify-content:center}
+.caption{font-size:14px;color:var(--soft);margin-top:12px;line-height:1.5}
+
+/* changes */
+.chg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.chg div{border-left:3px solid var(--pri);padding:4px 0 4px 16px}
+.chg b{display:block;font-size:17px;margin-bottom:6px}
+.chg p{font-size:15px;line-height:1.5;color:var(--soft)}
+
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;margin-top:32px;align-items:start}
+.pbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.plabel{font-size:14px;font-weight:600;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid #D9D5CD;background:#fff;color:var(--ink);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:500;min-height:40px;display:inline-flex;align-items:center;gap:6px}
+.chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+.chip .dot{width:6px;height:6px;border-radius:50%;background:var(--mint)}
+.chip[aria-pressed=false] .dot{background:var(--pri)}
+.hint{font-size:13px;color:var(--soft);margin-top:10px;line-height:1.5}
+.row2{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-top:22px}
+.seg{display:inline-flex;background:#EFECE6;border-radius:10px;padding:4px}
+.seg button{border:0;background:transparent;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:500;color:var(--ink);min-height:36px}
+.seg button[aria-pressed=true]{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.seg small{color:var(--pri);font-weight:600}
+.team{flex:1 1 240px}
+.team label{font-size:14px;font-weight:600;display:flex;justify-content:space-between}
+.team input{width:100%;accent-color:var(--pri);margin-top:8px;height:28px}
+.result{background:var(--dark);color:#fff;border-radius:14px;padding:24px;position:sticky;top:20px}
+.result .pn{font-size:14px;color:var(--ondark);font-weight:600}
+.result .pp{font-size:44px;font-weight:700;letter-spacing:-.03em;margin-top:6px}
+.result .pp span{font-size:16px;font-weight:500;color:var(--ondark);letter-spacing:0}
+.result .note{font-size:14px;color:var(--ondark);line-height:1.5;margin-top:6px}
+.result ul{list-style:none;padding:0;margin:16px 0 20px;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.result li::before{content:'✓ ';color:var(--mint)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.plan{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.plan.on{border-color:var(--pri);box-shadow:0 0 0 1px var(--pri)}
+.plan b{display:block;font-size:15px}
+.plan .amt{font-size:20px;font-weight:700;margin-top:4px}
+.plan p{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.45}
+.fine{font-size:13px;color:var(--soft);line-height:1.6;margin-top:18px}
+@media (max-width:980px){.price-grid{grid-template-columns:1fr}.result{position:static}}
+@media (max-width:600px){.plans{grid-template-columns:1fr}.pbox,.result{padding:18px}.result .pp{font-size:38px}}
+
+/* start */
+.start{background:var(--dark);color:#fff}
+.start .wrap{padding:64px 24px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center}
+.start h2{color:#fff;margin-top:0}
+.start p{color:var(--ondark);font-size:17px;line-height:1.55;margin-top:12px;max-width:560px}
+footer{font-size:14px;color:var(--soft)}
+footer .wrap{padding:28px 24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+
+.fade{animation:fade .35s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .wa{justify-self:start}
+  .pains{grid-template-columns:repeat(2,1fr)}
+  .how-grid{grid-template-columns:1fr}
+  .stage{position:static;order:-1}
+  .chg{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .hdr{padding:12px 16px}
+  .hdr .btn{padding:10px 14px;font-size:14px}
+  .hero .wrap{padding-top:28px;padding-bottom:40px}
+  .pills{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}
+  .pills::-webkit-scrollbar{display:none}
+  .pill{white-space:nowrap;padding:9px 14px;font-size:14px}
+  .hero .sub{font-size:17px}
+  section.s{padding:48px 0}
+  .pains{grid-template-columns:1fr}
+  .screen.phone{aspect-ratio:4/5}
+  .step{padding:12px}
+  .chrome .url{display:none}
+  .start .wrap{padding:48px 16px}
+}
+@media (prefers-reduced-motion:reduce){.fade,.bubble .ln{animation:none;transition:none}.typing i{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hdr">
+    <a class="logo" href="https://mindboxos.vercel.app" aria-label="MindboxOS home">
+      <i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/></svg></i>
+      <b>MindboxOS</b>
+    </a>
+    <nav style="display:flex;align-items:center;gap:18px"><a href="#pricing" style="color:var(--soft);text-decoration:none;font-size:15px">Pricing</a><a class="btn pri" id="hdrCta" href="#start">Book a demo</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="for">Built for</div>
+    <div class="pills" role="tablist" aria-label="Choose your industry" id="pills"></div>
+    <div class="hero-grid">
+      <div id="heroText"></div>
+      <div class="wa" aria-label="Example of the evening summary on WhatsApp">
+        <div class="wa-top">
+          <div class="wa-av"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/></svg></div>
+          <div><b>MindboxOS · from your business number</b><span>Evening summary · 7:00 PM</span></div>
+        </div>
+        <div id="waBody"></div>
+        <p class="wa-note">An example of the summary the owner gets each working evening. Names are invented.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap">
+    <div class="eyebrow">The problem</div>
+    <h2 id="painTitle"></h2>
+    <p class="lede" id="painLede"></p>
+    <div class="pains" id="pains"></div>
+  </div>
+</section>
+
+<section class="s how">
+  <div class="wrap">
+    <div class="eyebrow">How it works in MindboxOS</div>
+    <h2 id="howTitle"></h2>
+    <p class="lede">Tap a step to see it on the real product. Each clip plays on its own and moves to the next.</p>
+    <div class="how-grid">
+      <div class="steps" role="tablist" aria-label="Steps" id="steps"></div>
+      <div class="stage">
+        <div class="frame">
+          <div class="chrome"><i></i><i></i><i></i><span class="url" id="url">mindbox-os.vercel.app</span></div>
+          <div class="screen" id="screen">
+            <video id="vid" muted playsinline preload="metadata"></video>
+            <span class="tag">Real product · sample company</span>
+            <button class="ctl" id="ctl" aria-label="Pause"><svg id="ctlIcon" width="14" height="14" viewBox="0 0 24 24" fill="#fff"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg></button>
+          </div>
+        </div>
+        <p class="caption" id="caption"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap">
+    <div class="eyebrow">What changes</div>
+    <h2 id="chgTitle"></h2>
+    <div class="chg" id="chg"></div>
+  </div>
+</section>
+
+<section class="s how" id="pricing">
+  <div class="wrap">
+    <div class="eyebrow">Pricing</div>
+    <h2 id="priceTitle"></h2>
+    <p class="lede">One price for your company, not per person. You pay by how many modules you switch on. We have picked the ones used in the steps above; add or remove any.</p>
+    <div class="price-grid">
+      <div>
+        <div class="pbox">
+          <p class="plabel">Modules</p>
+          <div class="chips" id="chips"></div>
+          <p class="hint" id="chipHint"></p>
+          <div class="row2">
+            <div class="team"><label for="users"><span>People who will use it</span><span id="usersOut"></span></label><input type="range" id="users" min="5" max="150" step="1"></div>
+            <div class="seg" role="group" aria-label="Billing"><button id="bY" aria-pressed="true">Yearly <small>save 20%</small></button><button id="bM" aria-pressed="false">Monthly</button></div>
+          </div>
+        </div>
+        <div class="plans" id="plans"></div>
+      </div>
+      <div class="result" aria-live="polite">
+        <div class="pn" id="rPlan"></div>
+        <div class="pp" id="rPrice"></div>
+        <p class="note" id="rNote"></p>
+        <ul id="rMods"></ul>
+        <a class="btn light" id="trialCta" href="#">Start the 14-day free trial</a>
+      </div>
+    </div>
+    <p class="fine">Prices are before 18% GST. Your whole team is included up to the plan's limit; extra people cost ₹99 each a month. Free setup on yearly plans: we set up your stages, roles and approvals, import your data and train your team. WhatsApp runs on your own business number; Meta charges about ₹0.15 per update message, paid to them directly. Monthly billing costs 20% more and can be cancelled anytime.</p>
+  </div>
+</section>
+
+<section class="start" id="start">
+  <div class="wrap">
+    <div>
+      <h2 id="startTitle">See it with your own sites.</h2>
+      <p>Fifteen minutes on a call, on a job like yours. Then try it free for 14 days with your own team and sites.</p>
+    </div>
+    <div class="cta">
+      <a class="btn light" id="waCta" href="#">Book a demo on WhatsApp</a>
+      <a class="btn ghost" id="mailCta" href="#">Email us</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>MindboxOS by Mindbox Tech LLP, Surat · <a href="mailto:contact@mindboxtech.agency">contact@mindboxtech.agency</a> · <a href="https://wa.me/919726780138">+91 97267 80138</a></span>
+    <span><a href="https://mindboxos.vercel.app#modules">All modules</a> · <a href="https://mindboxos.vercel.app#pricing">Pricing</a></span>
+  </div>
+</footer>
+
+<script>
+const IND = {
+  hvac: {
+    mods: ['projects','site','service','finance'], team: 25,
+    pill: 'HVAC & MEP',
+    title: 'MindboxOS for HVAC & MEP contractors',
+    h1: 'Know what happened on every site today, without calling anyone.',
+    sub: 'For HVAC and MEP contractors running several sites at once, with long stage lists, material on the move and running bills.',
+    who: 'Central plants, VRF, ducting, chilled-water piping, electrical and plumbing packages.',
+    wa: { title: 'Sites today: 3 of 4 reported · no report from Riverfront Square mall · 2 sites blocked', lines: [
+      ['Riverfront Square mall — no report today.', 'Blocked: Consultant / client approval — waiting on the customer, 17 days.'],
+      ['Vatsalya Hospital — Imran (16 on site): Floor 3 east wing FCUs hung (14 nos). Insulation on floor 3 trunk ducting.', 'Blocked: Power & control cabling — waiting on the customer, 9 days.'],
+      ['Orbit Corporate Park — Sanjay (7 on site): Chilled-water balancing on risers A and B; AHU-7 strainer cleaned, flow now within 5%.'],
+      ['Smile Care Dental Clinic — Imran (5 on site): Cassettes 5 and 6 commissioned. Gas charging and leak test done on all 10 units.']
+    ]},
+    painTitle: 'Your sites run on phone calls and WhatsApp groups.',
+    painLede: 'Most HVAC and MEP owners know the work inside out. What is missing is one place that shows where every site stands today.',
+    pains: [
+      ['The day ends with phone calls', 'Site status lives in supervisors\u2019 heads and group chats. To know where a site stands, someone calls round every evening.'],
+      ['Blockers surface late', 'A site waits on a drawing approval, a short-shipped motor or the client\u2019s panel room, and you hear about it a week later.'],
+      ['Billing waits on site news', 'Running bills go out late because progress isn\u2019t in one place, and old invoices age without anyone chasing them.'],
+      ['Service visits slip', 'AMC visits and breakdown calls sit in a register. You find the missed one when the client complains.']
+    ],
+    howTitle: 'From the site to your phone, in five steps.',
+    steps: [
+      { clip: 'hv-report', phone: true, url: 'Site supervisor\u2019s phone', t: 'The supervisor sends the day\u2019s report', d: 'Work done, people on site, material received and used, hold-ups, tomorrow\u2019s plan and photos, sent from the phone.', mod: 'Site' },
+      { clip: 'hv-sites', url: 'mindbox-os.vercel.app/sites', t: 'You see every site on one page', d: 'Who reported and who didn\u2019t, what is blocked and on whom, material still to send, and billing against the order value.', mod: 'Site' },
+      { clip: 'hv-stage', url: 'mindbox-os.vercel.app/projects', t: 'Each project shows its stage and who has it', d: 'Your stages from enquiry to handover. A blocked step shows what it is waiting on, since when, and who has it.', mod: 'Projects' },
+      { clip: 'sv-amc', url: 'mindbox-os.vercel.app/amc', t: 'AMC visits run on a schedule', d: 'Every contract with its visit plan. Overdue visits are flagged before the client notices.', mod: 'Service' },
+      { clip: 'hv-money', url: 'mindbox-os.vercel.app/collections', t: 'Money owed, sorted by age', d: 'Every open invoice by customer and project, with its age. Record a part or full payment in a few taps.', mod: 'Finance' }
+    ],
+    caption: 'Sample company: an HVAC contractor with invented projects and people.',
+    chgTitle: 'What changes for an HVAC or MEP owner.',
+    chg: [
+      ['No evening calls', 'Supervisors report from the phone; you read one summary on WhatsApp.'],
+      ['Blockers with a name on them', 'Every stuck step shows who it waits on and for how many days.'],
+      ['Bills that follow the work', 'Progress, material and billing sit on the same page for each site.']
+    ]
+  },
+  facility: {
+    mods: ['site','service','stock'], team: 20,
+    pill: 'Facility management',
+    title: 'MindboxOS for facility management companies',
+    h1: 'Every site, every day, on one page. Without chasing supervisors.',
+    sub: 'For housekeeping, security, pest control and integrated facility management companies running many client sites.',
+    who: 'Hospitals, malls, tech parks, campuses, factories and offices.',
+    wa: { title: 'Sites today: 5 of 6 reported · no report from Pinnacle IT office · 1 site blocked', lines: [
+      ['Pinnacle IT office — no report today.'],
+      ['Westcoast Institute — Ganesh (20 on site): Trial cleaning of Block A and Hostel 1. Gardeners started on the main lawn.', 'Blocked: Client induction & SOP sign-off — waiting on the customer, 3 days.'],
+      ['Coastal City Mall — Shalini (34 on site): Food court and level 1–3 washrooms checked every hour. All 7 posts manned in both shifts.'],
+      ['Seva Hospital — Ravi (41 on site): Ward 3 washrooms refilled; OT corridor deep-cleaned after evening list.'],
+      ['Nethra Tech Park — Manjunath (33 on site): Glass facade at entrance cleaned. HVAC filters on floors 3–4 cleaned.']
+    ]},
+    painTitle: 'Your sites report in photos and voice notes. Nothing adds up.',
+    painLede: 'With staff at many client sites, the owner\u2019s day goes into finding out what happened, not deciding what to do.',
+    pains: [
+      ['Reports arrive as WhatsApp photos', 'Supervisors post in groups. By evening nobody can say which site reported, who was on site, or what went wrong.'],
+      ['Complaints get lost between calls', 'A client calls about an unfilled washroom or an empty gate. Who took it, who is on it, and is it already late?'],
+      ['Consumables disappear', 'Tissue, hand wash and chemicals go out to sites with no record of what was used where, until the store runs out.'],
+      ['Scheduled services are missed', 'Monthly pest control and DG maintenance live in someone\u2019s calendar. The missed visit shows up in the client\u2019s review meeting.']
+    ],
+    howTitle: 'From the supervisor\u2019s phone to your evening summary.',
+    steps: [
+      { clip: 'fm-report', phone: true, url: 'Site supervisor\u2019s phone', t: 'The supervisor sends the day\u2019s report', d: 'Work done, people on site, consumables received and used, hold-ups, tomorrow\u2019s plan and photos.', mod: 'Site' },
+      { clip: 'fm-sites', url: 'mindbox-os.vercel.app/sites', t: 'You see every client site on one page', d: 'Who reported and who didn\u2019t, people on site, what is blocked and on whom.', mod: 'Site' },
+      { clip: 'fm-complaints', url: 'mindbox-os.vercel.app/complaints', t: 'Client complaints are timed', d: 'Logged and assigned to the site supervisor at once, timed against your own response and fix targets, and escalated to the manager and then to you.', mod: 'Service' },
+      { clip: 'fm-stock', url: 'mindbox-os.vercel.app/inventory', t: 'Consumables tracked per store and site', d: 'See what each store holds and what each site used. Low stock is flagged.', mod: 'Stock' },
+      { clip: 'fm-scheduled', url: 'mindbox-os.vercel.app/amc', t: 'Scheduled services run on a plan', d: 'Pest control, rodent management, DG and HVAC upkeep as contracts with a visit schedule. Overdue visits are flagged.', mod: 'Service' }
+    ],
+    caption: 'Sample company: a facility management firm with invented sites and staff.',
+    chgTitle: 'What changes for a facility management owner.',
+    chg: [
+      ['One page, not twenty groups', 'Every site\u2019s day in one place, and one summary on WhatsApp each evening.'],
+      ['Complaints with a clock', 'Each one has an owner and a target, and you hear only when it slips.'],
+      ['Consumables you can account for', 'What went to each site and what was used, store by store.']
+    ]
+  },
+  service: {
+    mods: ['service','site','finance'], team: 15,
+    pill: 'Service & AMC contractors',
+    title: 'MindboxOS for service and AMC contractors',
+    h1: 'Every AMC visit on schedule. Every breakdown call on the clock.',
+    sub: 'For fire and safety, electrical, solar, lift, water treatment, CCTV and pest control companies that install, then maintain.',
+    who: 'Installation projects and annual maintenance contracts, in one place.',
+    wa: { title: 'Sites today: 3 of 3 reported', lines: [
+      ['Lakeview Towers — Arjun (4 on site): Hydrant line pressure test on floors 1–6 done. Sprinkler heads fitted in the basement.'],
+      ['Shree Textiles — Vikram (3 on site): Quarterly fire alarm and extinguisher check done; 2 extinguishers due for refill.'],
+      ['Green Acres School — Ritu (2 on site): Rooftop solar panels cleaned; inverter readings logged.']
+    ]},
+    painTitle: 'Installations are busy. Service is where you lose clients.',
+    painLede: 'Visits, breakdowns and renewals sit across registers, group chats and someone\u2019s memory. The client notices before you do.',
+    pains: [
+      ['AMC visits live in a register', 'Quarterly visits slip, and you find out at renewal time, or when the client\u2019s auditor asks.'],
+      ['Breakdown calls have no clock', 'Nobody can say which complaint is past its response time, or who is on it right now.'],
+      ['Projects and service share one team', 'Install jobs and service calls compete for the same technicians, with no shared view of the day.'],
+      ['Invoices trail the work', 'The visit is done, the invoice goes late, and the payment later still.']
+    ],
+    howTitle: 'Contracts, calls and visits in one place.',
+    steps: [
+      { clip: 'sv-amc', url: 'mindbox-os.vercel.app/amc', t: 'Every AMC with its visit plan', d: 'Contract value, visits done and due, and expiry. Overdue visits are flagged.', mod: 'Service' },
+      { clip: 'sv-complaint', url: 'mindbox-os.vercel.app/complaints', t: 'Breakdown calls on the clock', d: 'Each complaint has an owner and your own response and fix targets. It escalates to the manager and then to you if it slips.', mod: 'Service' },
+      { clip: 'hv-report', phone: true, url: 'Technician\u2019s phone', t: 'Site work reported from the phone', d: 'For installation jobs: work done, people on site, material and hold-ups, sent from the site.', mod: 'Site' },
+      { clip: 'hv-money', url: 'mindbox-os.vercel.app/collections', t: 'Money owed, sorted by age', d: 'Every open invoice by customer, with its age. Record a part or full payment in a few taps.', mod: 'Finance' }
+    ],
+    caption: 'Sample company shown: an HVAC service firm with invented data. Fire, lift, solar and water treatment contracts work the same way.',
+    chgTitle: 'What changes for a service and AMC contractor.',
+    chg: [
+      ['No missed visits', 'Every contract\u2019s schedule in one list, with the overdue ones at the top.'],
+      ['Calls with an owner', 'Each breakdown has a person, a target and a record of what was done.'],
+      ['Install and service together', 'Installation projects and service contracts run in one system, with one team.']
+    ]
+  },
+  interiors: {
+    mods: ['projects','site','finance'], team: 15,
+    pill: 'Interiors & civil',
+    title: 'MindboxOS for interior fit-out and civil contractors',
+    h1: 'Every fit-out on schedule. Every site building from the latest drawing.',
+    sub: 'For interior fit-out, civil and turnkey contractors and PMC firms handling several clients at once.',
+    who: 'Offices, retail, hospitality, homes and turnkey builds.',
+    wa: { title: 'Sites today: 3 of 4 reported · no report from Orchid Villa · 1 site blocked', lines: [
+      ['Orchid Villa — no report today.', 'Blocked: Material selection — waiting on the customer, 6 days.'],
+      ['Northstar office, 4th floor — Farhan (18 on site): Gypsum ceiling done in the work area. Carpentry started on reception.'],
+      ['Café Masala, Vesu — Neha (9 on site): Kitchen tiling finished. Electrical first fix on the seating side.'],
+      ['Patel residence — Kiran (6 on site): Wardrobe shutters fitted in two bedrooms. Polish from tomorrow.']
+    ]},
+    painTitle: 'Drawings change, clients call, and the site builds from an old revision.',
+    painLede: 'In fit-out and civil work, the expensive mistakes come from the gaps between the office, the client and the site.',
+    pains: [
+      ['Which drawing is current?', 'Revisions travel by WhatsApp and email. The site builds from Rev-B while Rev-C sits in someone\u2019s inbox.'],
+      ['Progress is a phone call', 'The client asks how far along it is, and you call the site to find out.'],
+      ['Approvals stall quietly', 'Waiting on a material selection or a design sign-off, nobody owns the chase and the date slips.'],
+      ['Running bills go out late', 'Billing waits for someone to work out what was done since the last bill.']
+    ],
+    howTitle: 'Stages, drawings, site reports and billing on one project.',
+    steps: [
+      { clip: 'in-projects', url: 'mindbox-os.vercel.app/projects', t: 'Every project and its stage', d: 'All running jobs with their stage, owner and value. Filter to the blocked ones in one tap.', mod: 'Projects' },
+      { clip: 'in-drawings', url: 'mindbox-os.vercel.app/projects', t: 'A drawing register on each project', d: 'Each drawing with its revision and approval, so the site and the office look at the same one.', mod: 'Projects' },
+      { clip: 'hv-report', phone: true, url: 'Site supervisor\u2019s phone', t: 'The supervisor reports from site', d: 'Work done, people on site, material, hold-ups, tomorrow\u2019s plan and photos.', mod: 'Site' },
+      { clip: 'in-diary', url: 'mindbox-os.vercel.app/sites', t: 'A site diary for every job', d: 'Today\u2019s reports, what is blocked, material at site item by item, and the days before.', mod: 'Site' },
+      { clip: 'hv-money', url: 'mindbox-os.vercel.app/collections', t: 'Money owed, sorted by age', d: 'Every open invoice by client and project, with its age. Record payments as they come in.', mod: 'Finance' }
+    ],
+    caption: 'Sample company shown: an HVAC contractor with invented data. Your own stages (design, approvals, civil, carpentry, handover) are set up when you start.',
+    chgTitle: 'What changes for a fit-out or civil contractor.',
+    chg: [
+      ['One current drawing', 'Every revision and its approval on the project, not in a chat.'],
+      ['Progress without calls', 'Site reports come in from the phone, so you can answer the client without calling the site.'],
+      ['Bills that follow the work', 'Progress, material and billing sit together for each job.']
+    ]
+  }
+}
+const CLIPS = /^\/(hvac|facility|service|interiors)?\/?$/.test(location.pathname) ? '/clips/' : 'clips/'
+const BIZ = { hvac: 'HVAC & MEP', facility: 'facility management', service: 'service & AMC', interiors: 'interiors & civil' }
+const ORDER = ['hvac', 'facility', 'service', 'interiors']
+const WA_NUM = '919726780138'
+const $ = id => document.getElementById(id)
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
+
+function pickFromUrl() {
+  const p = location.pathname.replace(/\/+$/, '').split('/').pop()
+  const q = new URLSearchParams(location.search).get('for')
+  const k = q || p
+  return IND[k] ? k : 'hvac'
+}
+
+let cur = null, stepIx = 0, waTimer = null, paused = false
+const vid = $('vid')
+
+function render(key, push) {
+  cur = key
+  const d = IND[key]
+  document.title = d.title
+  // pills
+  $('pills').innerHTML = ORDER.map(k => `<button class="pill" role="tab" aria-pressed="${k === key}" aria-selected="${k === key}" data-k="${k}">${esc(IND[k].pill)}</button>`).join('')
+  $('pills').querySelectorAll('.pill').forEach(b => b.onclick = () => render(b.dataset.k, true))
+  // hero
+  $('heroText').innerHTML = `<div class="fade"><h1>${esc(d.h1)}</h1><p class="sub">${esc(d.sub)}</p>
+    <div class="cta"><a class="btn light" href="${waLink(d)}">Book a demo on WhatsApp</a><a class="btn ghost" href="#how">See how it works</a></div>
+    <p class="who">${esc(d.who)}</p></div>`
+  playWa(d.wa)
+  // pains
+  $('painTitle').textContent = d.painTitle
+  $('painLede').textContent = d.painLede
+  $('pains').innerHTML = d.pains.map((p, i) => `<div class="pain fade" style="animation-delay:${i * 60}ms"><div class="n">${i + 1}</div><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div>`).join('')
+  // how
+  $('howTitle').textContent = d.howTitle
+  $('steps').innerHTML = d.steps.map((s, i) => `<button class="step" role="tab" aria-selected="false" data-i="${i}"><span class="k">${i + 1}</span><b>${esc(s.t)}</b><span class="d">${esc(s.d)}</span><span class="mod">Module: ${esc(s.mod)}</span><span class="bar"></span></button>`).join('')
+  $('steps').querySelectorAll('.step').forEach(b => b.onclick = () => { paused = false; setStep(+b.dataset.i); const r = $('screen').getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) $('screen').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }) })
+  $('caption').textContent = d.caption
+  // changes
+  $('chgTitle').textContent = d.chgTitle
+  $('chg').innerHTML = d.chg.map(c => `<div class="fade"><b>${esc(c[0])}</b><p>${esc(c[1])}</p></div>`).join('')
+  // ctas
+  $('waCta').href = waLink(d)
+  $('mailCta').href = 'mailto:contact@mindboxtech.agency?subject=' + encodeURIComponent('MindboxOS demo (' + BIZ[cur] + ')')
+  // url
+  if (push) {
+    const onSite = /^\/(hvac|facility|service|interiors)?\/?$/.test(location.pathname)
+    const url = onSite ? (key === 'hvac' ? '/' : '/' + key) : location.pathname + '?for=' + key
+    try { history.replaceState(null, '', url + location.hash) } catch (e) {}
+  }
+  initPrice(d)
+  setStep(0)
+}
+
+function waLink(d) {
+  return 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent('Hi, I would like a demo of MindboxOS for my ' + BIZ[cur] + ' business')
+}
+
+function playWa(wa) {
+  clearTimeout(waTimer)
+  const body = $('waBody')
+  const lines = wa.lines.map(l => `<div class="ln">• ${esc(l[0])}${l[1] ? ` <span class="blk">${esc(l[1])}</span>` : ''}</div>`).join('')
+  const html = `<div class="bubble"><div class="t">${esc(wa.title)}</div>${lines}<div class="time">7:00 PM ✓✓</div></div>`
+  if (reduce) { body.innerHTML = html; body.querySelectorAll('.ln').forEach(l => l.classList.add('on')); return }
+  body.innerHTML = '<div class="typing"><i></i><i></i><i></i></div>'
+  waTimer = setTimeout(() => {
+    body.innerHTML = html
+    const ls = body.querySelectorAll('.ln')
+    ls.forEach((l, i) => setTimeout(() => l.classList.add('on'), 350 + i * 650))
+  }, 1100)
+}
+
+
+const MODS = [
+  ['leads', 'Leads', 'Every enquiry, its source and owner'], ['sales', 'Sales', 'Quotes and orders'], ['projects', 'Projects', 'Your own stages, owners and drawings'],
+  ['site', 'Site', 'Daily site reports and the evening summary'], ['stock', 'Stock', 'Stores, sites and low stock'], ['finance', 'Finance', 'Invoices, collections and ageing'],
+  ['service', 'Service', 'AMC contracts and complaints'], ['field', 'Field', 'Check-in, visits and expenses'], ['dealer', 'Dealer Portal', 'Dealers order and see their dues']
+]
+const PLANS = [
+  { key: 'starter', name: 'Starter', base: 1499, inc: 10, max: 1, p: 'Any 1 module · up to 10 people · WhatsApp alerts' },
+  { key: 'growth', name: 'Growth', base: 3499, inc: 25, max: 3, p: 'Any 3 modules · up to 25 people · your own stages and approval rules' },
+  { key: 'full', name: 'Full Suite', base: 5999, inc: 50, max: 9, p: 'All 9 modules, Dealer Portal included · up to 50 people' }
+]
+const inr = n => '₹' + Math.round(n).toLocaleString('en-IN')
+let picked = new Set(), users = 20, yearly = true
+function initPrice(d) {
+  picked = new Set(d.mods); users = d.team
+  $('priceTitle').textContent = 'What it costs for ' + ({ hvac: 'an HVAC or MEP company', facility: 'a facility management company', service: 'a service or AMC contractor', interiors: 'an interiors or civil contractor' })[cur] + '.'
+  $('users').value = users
+  calc()
+}
+function calc() {
+  const d = IND[cur]
+  $('chips').innerHTML = MODS.map(m => `<button class="chip" aria-pressed="${picked.has(m[0])}" data-m="${m[0]}" title="${esc(m[2])}">${d.mods.includes(m[0]) ? '<span class="dot"></span>' : ''}${esc(m[1])}</button>`).join('')
+  $('chips').querySelectorAll('.chip').forEach(b => b.onclick = () => { const k = b.dataset.m; picked.has(k) ? picked.delete(k) : picked.add(k); calc() })
+  $('chipHint').textContent = 'Marked with a dot: the modules in the steps above (' + d.mods.map(k => MODS.find(m => m[0] === k)[1]).join(', ') + ').'
+  $('usersOut').textContent = users + ' people'
+  $('bY').setAttribute('aria-pressed', yearly); $('bM').setAttribute('aria-pressed', !yearly)
+  const mult = yearly ? 1 : 1.2, n = picked.size
+  let best = null
+  if (n) best = PLANS.filter(p => n <= p.max).map(p => ({ p, extra: Math.max(0, users - p.inc), cost: p.base * mult + Math.max(0, users - p.inc) * 99 })).sort((a, b) => a.cost - b.cost)[0]
+  $('plans').innerHTML = PLANS.map(p => `<div class="plan${best && best.p.key === p.key ? ' on' : ''}"><b>${p.name}</b><div class="amt">${inr(p.base * mult)}<span style="font-size:13px;font-weight:500;color:var(--soft)"> / month</span></div><p>${esc(p.p)}</p></div>`).join('')
+  if (!best) {
+    $('rPlan').textContent = 'Pick a module'; $('rPrice').textContent = '—'; $('rNote').textContent = 'Choose the modules you need to see your price.'; $('rMods').innerHTML = ''
+  } else {
+    $('rPlan').textContent = 'Your plan: ' + best.p.name
+    $('rPrice').innerHTML = inr(best.cost) + ' <span>/ month</span>'
+    $('rNote').textContent = 'Includes ' + best.p.inc + ' people' + (best.extra ? ', plus ' + best.extra + ' extra at ₹99 each' : '') + '. About ' + inr(best.cost / users) + ' per person a month' + (yearly ? ', billed ' + inr(best.cost * 12) + ' a year' : ', billed monthly') + '. Before GST.'
+    const names = MODS.filter(m => picked.has(m[0])).map(m => m[1])
+    const room = best.p.max === 9 ? '' : (best.p.max - n > 0 ? `<li>Room for ${best.p.max - n} more module${best.p.max - n > 1 ? 's' : ''}</li>` : '')
+    $('rMods').innerHTML = names.map(x => `<li>${esc(x)}</li>`).join('') + room + (best.p.max === 9 && n < 9 ? `<li>The other ${9 - n} modules, whenever you need them</li>` : '')
+  }
+  const msg = 'Hi, I would like to start the 14-day free trial of MindboxOS for my ' + BIZ[cur] + ' business' + (best ? ' (' + best.p.name + ': ' + MODS.filter(m => picked.has(m[0])).map(m => m[1]).join(', ') + '; about ' + users + ' people)' : '')
+  $('trialCta').href = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(msg)
+}
+$('users').oninput = e => { users = +e.target.value; calc() }
+$('bY').onclick = () => { yearly = true; calc() }
+$('bM').onclick = () => { yearly = false; calc() }
+
+let barRaf = null
+function setStep(i) {
+  const d = IND[cur]
+  stepIx = i
+  const s = d.steps[i]
+  $('steps').querySelectorAll('.step').forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.querySelector('.bar').style.width = '0' })
+  $('screen').classList.toggle('phone', !!s.phone)
+  $('url').textContent = s.url
+  vid.poster = CLIPS + s.clip + '.jpg'
+  vid.src = CLIPS + s.clip + '.mp4'
+  vid.load()
+  if (!paused && inView) vid.play().catch(() => {})
+  setIcon()
+}
+vid.addEventListener('ended', () => {
+  if (paused) return
+  const n = IND[cur].steps.length
+  setStep((stepIx + 1) % n)
+})
+function tick() {
+  const b = $('steps').querySelectorAll('.step')[stepIx]
+  if (b && vid.duration) b.querySelector('.bar').style.width = (100 * vid.currentTime / vid.duration) + '%'
+  barRaf = requestAnimationFrame(tick)
+}
+tick()
+
+function setIcon() {
+  $('ctlIcon').innerHTML = vid.paused ? '<path d="M7 5l12 7-12 7z"/>' : '<rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/>'
+  $('ctl').setAttribute('aria-label', vid.paused ? 'Play' : 'Pause')
+}
+vid.addEventListener('play', setIcon); vid.addEventListener('pause', setIcon)
+$('ctl').onclick = () => { if (vid.paused) { paused = false; vid.play().catch(() => {}) } else { paused = true; vid.pause() } }
+
+let inView = false
+new IntersectionObserver(es => es.forEach(e => {
+  inView = e.isIntersecting
+  if (inView && !paused) vid.play().catch(() => {}); else vid.pause()
+}), { threshold: 0.35 }).observe($('screen'))
+
+document.querySelector('.hero').id = 'top'
+document.querySelector('.how').id = 'how'
+render(pickFromUrl(), false)
+</script>
+</body>
+</html>
